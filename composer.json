@@ -16,7 +16,6 @@
         "elibyy/tcpdf-laravel": "^13.0",
         "exceedone/exment": "^7.3",
         "exceedone/exment-admin-core": "^2.1.1",
-        "exment-git/spout": "^4.0",
         "guzzlehttp/guzzle": "^7.8",
         "illuminate/support": "^13.0",
         "intervention/image": "^2.7",
