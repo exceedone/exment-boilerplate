@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d40ca38e9694ddfa509cf12913836519",
+    "content-hash": "5dedadebe1fca4b45f7b39cfb750f62e",
     "packages": [
         {
             "name": "aacotroneo/laravel-saml2",
@@ -6537,16 +6537,16 @@
         },
         {
             "name": "onelogin/php-saml",
-            "version": "3.10.0",
+            "version": "3.11.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/SAML-Toolkits/php-saml.git",
-                "reference": "dd53b1813ea86afcfdb325b41517d4b840030a7f"
+                "reference": "335004b257142339b00f02f348b38e734a07d3a0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/SAML-Toolkits/php-saml/zipball/dd53b1813ea86afcfdb325b41517d4b840030a7f",
-                "reference": "dd53b1813ea86afcfdb325b41517d4b840030a7f",
+                "url": "https://api.github.com/repos/SAML-Toolkits/php-saml/zipball/335004b257142339b00f02f348b38e734a07d3a0",
+                "reference": "335004b257142339b00f02f348b38e734a07d3a0",
                 "shasum": ""
             },
             "require": {
@@ -6594,8 +6594,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-18T14:59:29+00:00",
-            "published-time": "2026-11-18T15:13:25+00:00"
+            "time": "2026-11-24T18:41:29+00:00",
+            "published-time": "2026-11-24T18:44:41+00:00"
         },
         {
             "name": "paragonie/constant_time_encoding",
