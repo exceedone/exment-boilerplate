@@ -31,5 +31,10 @@
         <env name="TELESCOPE_ENABLED" value="false"/>
         <!-- Exment's tests open pages at /admin/... (a site without the prefix is tested by switching the setting in the test) -->
         <env name="ADMIN_ROUTE_PREFIX" value="admin"/>
+        <!-- the other prefixes of the three layers as a site of today with "/admin" (.env.mysql has those of a new site):
+             the settings computed (admin/manage), the API under the prefix of the screens -->
+        <env name="EXMENT_PUBLIC_ROUTE_PREFIX" value=""/>
+        <env name="EXMENT_MANAGE_ROUTE_PREFIX" value=""/>
+        <env name="EXMENT_API_ROUTE_PREFIX" value="admin"/>
     </php>
 </phpunit>
