@@ -238,10 +238,15 @@ return [
          *
          * All method to path like: admin/auth/logs
          * or specific method to path like: get:admin/auth/logs.
+         *
+         * The operation log itself: under the prefix of the screens (ADMIN_ROUTE_PREFIX), and
+         * under the prefix of the admin screens (EXMENT_MANAGE_ROUTE_PREFIX; not set: the
+         * prefix of the screens + "/manage", or "manage") where it moves with the three layers.
          */
-        'except' => [
+        'except' => array_values(array_unique([
             env('ADMIN_ROUTE_PREFIX', 'admin').'/auth/logs*',
-        ],
+            trim((string) (env('EXMENT_MANAGE_ROUTE_PREFIX') ?: trim(env('ADMIN_ROUTE_PREFIX', 'admin').'/manage', '/')), '/').'/auth/logs*',
+        ])),
 
         /*
          * Replace input fields that should not be logged
