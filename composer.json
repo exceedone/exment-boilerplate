@@ -5,6 +5,7 @@
     "keywords": ["framework", "laravel"],
     "license": "MIT",
     "require": {
+        "onelogin/php-saml": "^3.11",
         "php": "^8.2",
         "ext-ldap": "*",
         "aacotroneo/laravel-saml2": "2.1",
