@@ -107,6 +107,11 @@
         ]
     },
     "config": {
+        "audit": {
+            "ignore": {
+                "PKSA-2q83-1815-s24b": "tecnickcom/tcpdf 6.x (required by elibyy/tcpdf-laravel): Exment gives TCPDF only escaped text, local files and inline image data, never a URL. To be removed with the move to TCPDF 7."
+            }
+        },
         "allow-plugins": {
             "kylekatarnls/update-helper": true,
             "php-http/discovery": true
