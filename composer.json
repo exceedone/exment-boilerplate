@@ -36,7 +36,7 @@
         "myclabs/php-enum": "^1.8",
         "onelogin/php-saml": "^4.6",
         "openspout/openspout": "^4.28",
-        "phpoffice/phpspreadsheet": "^2.4.2",
+        "phpoffice/phpspreadsheet": "^5.13",
         "phpseclib/phpseclib": "^3.0",
         "pragmarx/google2fa": "^8.0",
         "spatie/flysystem-dropbox": "^3.0",
