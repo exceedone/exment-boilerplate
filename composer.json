@@ -14,7 +14,7 @@
         "composer/composer": "^2.7",
         "doctrine/dbal": "^4.1",
         "elibyy/tcpdf-laravel": "^13.0",
-        "exceedone/exment": "dev-develop/8.0.0 as 8.0.0",
+        "exceedone/exment": "^8.0",
         "exceedone/exment-admin-core": "^3.0",
         "guzzlehttp/guzzle": "^7.8",
         "illuminate/support": "^13.0",
