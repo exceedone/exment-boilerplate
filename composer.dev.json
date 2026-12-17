@@ -5,15 +5,16 @@
     "keywords": ["framework", "laravel"],
     "license": "MIT",
     "require": {
+        "onelogin/php-saml": "^4.6",
+        "robrichards/xmlseclibs": "^4.0.2",
         "php": "^8.2",
         "ext-ldap": "*",
-        "aacotroneo/laravel-saml2": "2.1",
         "composer/composer": "^2.7",
         "dms/phpunit-arraysubset-asserts": "^0.5.0",
         "doctrine/dbal": "^4.1",
         "elibyy/tcpdf-laravel": "^11.4",
         "exceedone/exment": "dev-master",
-        "exceedone/exment-admin-core": "dev-master as 1.0.5",
+        "exceedone/exment-admin-core": "dev-master as 2.99.0",
         "exment-git/spout": "^4.0",
         "guzzlehttp/guzzle": "^7.8",
         "illuminate/support": "^12.0",
@@ -125,6 +126,11 @@
         }
     ],
     "config": {
+        "audit": {
+            "ignore": {
+                "PKSA-2q83-1815-s24b": "tecnickcom/tcpdf 6.x (required by elibyy/tcpdf-laravel): Exment gives TCPDF only escaped text, local files and inline image data, never a URL. To be removed with the move to TCPDF 7."
+            }
+        },
         "allow-plugins": {
             "kylekatarnls/update-helper": true,
             "php-http/discovery": true
