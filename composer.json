@@ -35,7 +35,6 @@
         "mews/purifier": "^3.4",
         "myclabs/php-enum": "^1.8",
         "onelogin/php-saml": "^4.6",
-        "openspout/openspout": "^4.28",
         "phpoffice/phpspreadsheet": "^5.13",
         "phpseclib/phpseclib": "^3.0",
         "pragmarx/google2fa": "^8.0",
@@ -109,8 +108,7 @@
         "classmap-authoritative": false,
         "audit": {
             "ignore": {
-                "PKSA-2q83-1815-s24b": "tecnickcom/tcpdf 6.x (required by elibyy/tcpdf-laravel): Exment gives TCPDF only escaped text, local files and inline image data, never a URL. To be removed with the move to TCPDF 7.",
-                "PKSA-fzw3-cjhk-3239": "openspout 4.x has no corrected release for PHP 8.3 yet; temporary, removed or replaced before 8.0.0."
+                "PKSA-2q83-1815-s24b": "tecnickcom/tcpdf 6.x (required by elibyy/tcpdf-laravel): Exment gives TCPDF only escaped text, local files and inline image data, never a URL. To be removed with the move to TCPDF 7."
             }
         },
         "allow-plugins": {
