@@ -16,7 +16,7 @@ return [
     */
 
     // BROADCAST_CONNECTION (Laravel 11 and later), else BROADCAST_DRIVER (the name before)
-    'default' => env('BROADCAST_CONNECTION', env('BROADCAST_DRIVER', 'null')),
+    'default' => env('BROADCAST_CONNECTION') ?: (env('BROADCAST_DRIVER') ?: 'null'),
 
     /*
     |--------------------------------------------------------------------------
