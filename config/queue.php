@@ -13,8 +13,7 @@ return [
     |
     */
 
-    // QUEUE_CONNECTION, else QUEUE_DRIVER (the name before Laravel 5.7)
-    'default' => env('QUEUE_CONNECTION') ?: (env('QUEUE_DRIVER') ?: 'sync'),
+    'default' => env('QUEUE_CONNECTION', 'sync'),
 
     /*
     |--------------------------------------------------------------------------

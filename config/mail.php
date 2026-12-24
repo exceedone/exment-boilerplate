@@ -13,8 +13,7 @@ return [
     |
     */
 
-    // MAIL_MAILER, else MAIL_DRIVER (the name before Laravel 7)
-    'default' => env('MAIL_MAILER') ?: (env('MAIL_DRIVER') ?: 'smtp'),
+    'default' => env('MAIL_MAILER', 'smtp'),
 
     /*
     |--------------------------------------------------------------------------
