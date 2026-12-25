@@ -15,7 +15,8 @@ return [
     |
     */
 
-    'default' => env('CACHE_DRIVER', 'file'),
+    // CACHE_STORE (Laravel 11 and later), else CACHE_DRIVER (the name before): a site keeps its .env as it is. An empty value counts as not set
+    'default' => env('CACHE_STORE') ?: (env('CACHE_DRIVER') ?: 'file'),
 
     /*
     |--------------------------------------------------------------------------
