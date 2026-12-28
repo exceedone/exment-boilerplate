@@ -34,7 +34,6 @@
         "meilisearch/meilisearch-php": "^1.10",
         "mews/purifier": "^3.4",
         "myclabs/php-enum": "^1.8",
-        "onelogin/php-saml": "^4.6",
         "phpoffice/phpspreadsheet": "^5.13",
         "phpseclib/phpseclib": "^3.0",
         "pragmarx/google2fa": "^8.0",
